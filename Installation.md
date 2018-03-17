@@ -7,5 +7,5 @@
 ### Configuration
 `to-do`
 
-### Running
+### Usage
 `to-do`
