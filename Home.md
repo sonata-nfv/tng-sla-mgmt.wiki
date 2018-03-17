@@ -7,7 +7,7 @@ Here you find additional specifications and documentations for the 5GTANGO SLA M
 The documentation produced can be found in the following pages:
 * [Introduction](https://github.com/ekapassa/tng-sla-mgmt/wiki/Introduction)
 * [Component Architecture](https://github.com/ekapassa/tng-sla-mgmt/wiki/Architecture)
-* [Installation](https://github.com/ekapassa/tng-sla-mgmt/wiki/Installation)
+* [Installation](https://github.com/ekapassa/tng-sla-mgmt/wiki/Installation)  `to-do`
 * [SLA Descriptors](https://github.com/ekapassa/tng-sla-mgmt/wiki/SLA-Descriptors)
 * [API Specification](https://github.com/ekapassa/tng-sla-mgmt/wiki/API-Specification)
 * [SLA Management Workflow](https://github.com/ekapassa/tng-sla-mgmt/wiki/SLA-Management-Workflow)
