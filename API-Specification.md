@@ -13,10 +13,10 @@ The ones related to the SLA Manager and implemented from the 5GTANGO Catalogue a
 Additional to those, the SLA Manager component supports two additional APIs in its own core. These are described below:   
 
 
-| Action                | Method | Endpoint           |          Comment           | 
+| Action                | Method | curl               |          Comment           | 
 | ----                  | ---    | ------             | ------                     |
-|Create a new template  | `POST` | `slas/templategeneration?uuid=<selected_uuid>&providerId=<providerId>&templateName=<templateName>&expireDate=<expireDate>` | Allows to create a new template based on a specific NS. It is "attached" to a specified Service Provider. |
-|Modify an existing template  | `PUT` | `slas/templates?templateId=<templateId>` | Updates the template identified by TemplateId. |
+|Create a new template  | `POST` | `curl "http://tng-sla-manager:8080/tng-sla-mgmt/slas/templategeneration?nsd_uuid=506dc453-3e83-4767-b26d-4a0d885768df&templateName=<the-given-template-name>&expireDate=<the-given-expiration-date>"` | Allows to create a new template based on a specific NS. It is "attached" to a specified Service Provider. |
+|Modify an existing template  | `PUT` | `slas/templates?uuid=<sla-template-uuid>` | Updates the template identified by TemplateId. |
 
 
 ## SLA Agreements
