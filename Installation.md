@@ -22,3 +22,9 @@ Or, if you have docker and docker-compose installed, you can run:
   docker-compose up
 ```
 ### Usage
+The following shows how to run SLA management framework:
+* First, make sure there is a network service descriptor in the 5GTANGO Catalogue
+* Also there is a corresponding policy descriptor for the specific network service descriptor
+* For the generation of a SLA Template use the API call provided below
+* For editing a SLA Template use the API call provided below
+* For modifying a SLA Template use the API call provided below
