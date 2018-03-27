@@ -21,3 +21,4 @@ Or, if you have docker and docker-compose installed, you can run:
 ```sh
   docker-compose up
 ```
+### Usage
