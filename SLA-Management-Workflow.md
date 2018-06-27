@@ -10,16 +10,3 @@ While there are several SLAs that can be potentially managed between diﬀerent 
 ## SLA Template Customization
 
 ![SLA Template Customization](images/sla-template-edit-flow.png)
-
-## State and Status of a SLA Template
-
-![State and Status of a SLA Template](images/sla-template-state-diagram.png)
-
-## One Shot Negotiation Process
-`to-do`
-
-## SLA Agreement Formulation
-`to-do`
-
-## SLA Template Generation Optimization
-`to-do`
