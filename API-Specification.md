@@ -1,22 +1,39 @@
 ## SLA Templates RestAPIs
 
-Most of the APIs are described in the [5GTANGO Catalogue](https://github.com/sonata-nfv/tng-cat#usage). 
-The ones related to the SLA Manager and implemented from the 5GTANGO Catalogue are the following:
-* Upload a SLA Template to the Catalogue
-* List of all available SLA Templates - allows to get all the generated SLA Templates
-* List of all published SLA Templates - allows to get all the generated SLA Templates, that are published/available to the costumers
-* List of all published SLA Templates per NS - allows to get all the generated SLA Templates that are published/available to the costumers, and are matched to a specific NS.
-* Get SLA Template detailed information - GET a detailed description for a specific SLA Template
-* Delete SLA Template - deletes a SLA Template from the Catalogue. This API is only allowed when the template status is is  unpublished and disabled.
+### SLA Templates
 
-More details for these APIs can be found at [here](https://github.com/sonata-nfv/tng-cat#usage).
+|           Action          | HTTP Method |                  Endpoint            |  
+| --------------------------| ----------- | --------------------------------------- |  
+| Create a new SLA Template |    `POST`   | `curl -X POST -H "Content-type:application/x-www-form-urlencoded" -d "nsd_uuid=<>&guaranteeId=<>&expireDate=<>&templateName=<>" http://localhost:8080tng-sla-mgmt/api/slas/v1/templates` |  
+| Get existing SLA Template |    `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/` |  
+| Get specific SLA Template based on uuid | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/{sla_uuid}` |  
+| Delete a SLA Template     |    `DELETE` | `curl -X DELETE http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/{sla_uuid}` |  
 
 
-Additional to those, the SLA Manager component supports two additional APIs in its own core. These are described below:   
+### SLA Agreements
+
+|           Action           | HTTP Method |                  Endpoint            |  
+| -------------------------- | ----------- | --------------------------------------- |  
+| Get existing Agreements| `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/` | 
+| Get specific Agreement details based on uuid | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/{sla_uuid}` |   
+| Get Agreements per (instatiated) NS   | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/service/{ns_uuid}` |  
+| Get Agreement guarantee terms| `GET`  | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/guarantee-terms/{sla_uuid}` |  
 
 
-| Action                         | Method | curl               |          Comment           | 
-| ----                           | ---    | ------             | ------                     |
-|Create a new template           | `POST` | `curl "http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/{nsd_uuid}?templateName=<>&expireDate=<>"`| Allows to create a new template based on a specific NS. It is "attached" to a specified Service Provider.                                       |
-|Edit an existing template       | `PUT`  | `curl "http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/{sla_uuid}?field=<>&old_value=<>&value=<>"`             | Updates the template identified by the sla template id (uuid) by editing specific fields in the template                                        |
-|Customize an existing template     | `PUT`  | `curl "http://localhost:8080/tng-sla-mgmt/api/slas/v1/templates/customize/{sla_uuid}?objectives=<>&slo_value=<>&slo_definition=<>&slo_unit=<>&metric=<>&expression=<>&expression_unit=<>&rate=<>&parameter_name=<>&parameter_value=<>&parameter_definition=<>&parameter_unit=<>"`  | Updates the template identified by the sla template id (uuid) by adding new objectives in the template            |
+### SLA Management
+
+|           Action          | HTTP Method |                  Endpoint              |  
+| --------------------------| ----------- | --------------------------------------- |  
+| Access a predefined list of Service Guarantees (SLOs)| `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/guaranteesList` |  
+| Access a list with all the ns template correlations | `GET`  | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/templates/` |  
+| Access a list with NS that have associated templates | `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/templates/true` |  
+| Access a list with NS that do not have associated templates yet| `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/templates/false` |  
+| Access a list with NS that have associated agreements| `GET`   | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/agreements/true` |  
+| Access a list with NS that do not have associated agreements yet| `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/agreements/false`|  
+
+
+Expected returned data for all the mentioned endpoint is:
+
+* `HTTP` code `200` (`Ok`) 
+* `HTTP` code `400` (`Bad Request`)
+* `HTTP` code `404` (`Not Found`)
