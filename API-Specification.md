@@ -1,5 +1,3 @@
-## SLA Templates RestAPIs
-
 ### SLA Templates
 
 |           Action          | HTTP Method |                  Endpoint            |  
