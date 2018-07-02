@@ -1,6 +1,6 @@
 Welcome to the [tng-sla-mgmt](https://github.com/sonata-nfv/tng-sla-mgmt) wiki!
 
-Here you find additional specifications for the 5GTANGO SLA Manager component.
+Here you find additional information for the 5GTANGO SLA Manager component.
 
 ## Documentation
 
