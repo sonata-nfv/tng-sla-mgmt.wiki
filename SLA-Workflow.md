@@ -15,14 +15,14 @@ name or/and diffrent version.
 
 ### NS Instantiation & definition of associated SLA
 
-*  STEP 5: When the SLA Manager receives a message in the RabbitMQ that defines a succesfull instantiated NS (status='READY'), a correlation between instantiated NS - customer - selected SLA is created.
+*  STEP 5: When the SLA Manager receives a message in the RabbitMQ that defines a succesfull instantiated NS (`status=READY'), a correlation between instantiated NS - customer - selected SLA is created.
 *  STEP 6: The SLA Agreement is available and stored in the SLA Manager's database.
 
 ### NS monitoring and SLA violation alert
 
 *  STEP 7: Once an SLA in attached to an instantiated NS, the SLA Manager is responsible to send to the Monitoring Manager some rules to monitor appropriate the metrics guaranteed in the SLA.
 *  STEP 8: When a metric exceed the defined rule, the SLA Manager consumes the appropriate message from the Monitoring Manager.
-*  STEP 9: If a metric is exceeded the SLA Manager make an alert to RabbitMQ ( topic: `slas.tng.sla.violation` ) that indicates which SLA was violated, when and which reason caused the metric to fail.
+*  STEP 9: If a metric is exceeded the SLA Manager make an alert to RabbitMQ ( topic: `tng.sla.violation` ) that indicates which SLA was violated, when and which reason caused the metric to fail.
 
 ###  NS termination & removal of associated SLA
 
