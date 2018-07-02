@@ -5,8 +5,3 @@ While there are several SLAs that can be potentially managed between diﬀerent 
 ### SLA Template Generation
 
 ![ SLA Template Generation](images/sla-template-generation-flow.png)
-
-
-## SLA Template Customization
-
-![SLA Template Customization](images/sla-template-edit-flow.png)
