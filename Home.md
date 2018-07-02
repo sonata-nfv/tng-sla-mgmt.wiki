@@ -10,6 +10,6 @@ The documentation produced can be found in the following pages:
 * [Installation](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Installation)
 * [SLA Descriptors](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Descriptors)
 * [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
-* [SLA Management Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Management-Workflow)
+* [SLA Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Workflow)
 
 
