@@ -3,5 +3,3 @@ In order for a network service to be deployed in the service provider’s infras
 While there are several SLAs that can be potentially managed between diﬀerent actors, the SLA Manager of 5GTANGO primarily focuses on the interaction between the sService Provider and the Costumers.  
 
 ### SLA Template Generation
-
-![ SLA Template Generation](images/sla-template-generation-flow.png)
