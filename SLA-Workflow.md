@@ -29,5 +29,5 @@ name or/and diffrent version.
 *  STEP 10: Once a NS is terminated, all the associated SLA (the agreements, not the templates) are removed from the SLA Manager's database. In addition, the Monitoring Manager gets informed, in order to
 stop monitoring the metrics for the SLA that is associated to the terminated NS.
 
-![SLA FLOW](images/SLA_FLOW-Y1.png)
+![SLA FLOW](images/SLA_FLOW-Y1.jpg)
  
