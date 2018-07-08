@@ -33,5 +33,6 @@
 Expected returned data for all the mentioned endpoint is:
 
 * `HTTP` code `200` (`Ok`) 
+* `HTTP` code `201` (`Created`) 
 * `HTTP` code `400` (`Bad Request`)
 * `HTTP` code `404` (`Not Found`)
