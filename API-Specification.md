@@ -17,6 +17,15 @@
 | Get Agreements per (instatiated) NS   | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/service/{ns_uuid}` |  
 | Get Agreement guarantee terms| `GET`  | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/agreements/guarantee-terms/{sla_uuid}` |  
 
+### SLA Agreements
+
+|           Action           | HTTP Method |                  Endpoint            |  
+| -------------------------- | ----------- | --------------------------------------- |  
+| Get all violations | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/violations/` | 
+| Get a specific violation | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/violations/{ns_uuid}/{sla_uuid}`| 
+
+
+
 
 ### SLA Management
 
