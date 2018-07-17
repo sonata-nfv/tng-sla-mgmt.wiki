@@ -9,7 +9,7 @@ Here you find additional information for the 5GTANGO SLA Manager component.
 
 The documentation produced can be found in the following pages:
 * [Introduction](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Introduction)
-* [Component Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Architecture)
+* [SLA Manager Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Architecture)
 * [Installation](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Installation)
 * [SLA Descriptors](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Descriptors)
 * [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
