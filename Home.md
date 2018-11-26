@@ -16,5 +16,6 @@ The documentation produced can be found in the following pages:
 * [SLA Correlations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Correlations)
 * [SLA Violations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Violations)
 * [SLA Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Workflow)
+* [Logging](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Logging)
 
 
