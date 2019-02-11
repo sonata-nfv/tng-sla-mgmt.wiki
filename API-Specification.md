@@ -1,2 +1,2 @@
 * [API Specification v4.0](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification-v4.0)    
-* [API Specification master](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification-master)
+* [API Specification master](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification-master)
