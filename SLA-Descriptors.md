@@ -20,81 +20,92 @@ The main SLA Templates building block of the reference model are the following:
 	*  description
 *  sla_template - contains detailed information for the specific SLA Template
     *  template_name
-	*  offered_date
-	*  valid_until
-*  ns - contains detailed information for the linked Network Service
+    *  offer_date
+    *  expiration_date
+    *  provider_name
+    *  template_initiator
+*  service - contains detailed information for the linked Network Service
     *  ns_uuid
-	*  ns_vendor
-	*  ns_name
-	*  ns_version
-	*  ns_description
+    *  ns_vendor
+    *  ns_name
+    *  ns_version
 *  guaranteeTerms - contains detailed information for the sla guarantee terms
     *  guaranteeID
-	*  name
-	*  definition
-	*  value
-	*  operator
-	*  unit
-	*  serviceLevelObjetive  - details for the specific slo
-	    *  duration
-		*  parameters
-		*  serviceLevel
-		*  target_value
-		*  serviceLevelDetail - details foreach component of the slo
+    *  guarantee_name
+    *  guarantee_threshold
+    *  guarantee_operator
+    *  guarantee_unit
+    *  guarantee_period
+    *  guarantee_definition
+    *  guarantee_service_level
+    *  target_slo
+        *  target_kpi
+	*  target_value
+	*  target_operator
+        *  target_duration
+        *  target_period
+        *  target_service_level
+*  licences- contains licensing information for the service included in the SLA
+    *  service_based
+        *  service_licence_type
+        *  service_licence_instances
+        *  service_licence_period
+        *  service_licence_expiration_date
 		
 ## SLA Template Example - A Premium SLA Template
 
 ```json
 {
   "descriptor_schema": "https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/sla-template-descriptor/sla-template-schema.yml",
-  "name": "example-sla-template-premium",
-  "vendor": "tango-sla-template",
-  "version": "1.0",
+  "name": "silver-template-example",
+  "vendor": "UPRC",
+  "version": "2.0",
   "author": "Evgenia Kapassa, Marios Touloupou",
-  "description": "This is a simple SLA Template for 5GTANGO Release 1",
+  "description": "This is a silver SLA Template for Haproxy service",
   "sla_template": {
-    "template_name": "Premium",
-    "offered_date": "2018-05-30 10:00:00",
-    "valid_until": "2019-05-30 10:00:00",
-    "ns": {
-      "ns_uuid": "413635ba-490a-46e0-a022-fc6f7186c26c",
-      "ns_vendor": "eu.sonata-nfv.service-descriptor",
-      "ns_name": "sonata-demo",
-      "ns_version": "0.2.1",
-      "ns_description": "The network service descriptor for the SONATA demo, comprising iperf, a firewall, and tcpump.",
+    "template_name": "Silver",
+    "offer_date": "2018-11-14T11:35:10Z",
+    "expiration_date": "2019-11-14T11:35:10Z",
+    "provider_name": "Telefonica",
+    "template_initiator": "Evgenia Kapassa",
+    "service": {
+      "ns_uuid": "0e69ccfd-d9ba-4439-99b8-cd4f2a059457",
+      "ns_name": "ns-squid-haproxy",
+      "ns_vendor": "eu.5gtango",
+      "ns_version": "0.2",
       "guaranteeTerms": [
         {
           "guaranteeID": "g1",
-          "name": "Resilience ",
-          "definition": "Resilience is the persistence of dependability when facing changes",
-          "value": "60000",
-          "operator": "greater",
-          "unit": "sec",
-          "serviceLevelObjetive": {
-            "period": "Daily",
-            "parameter": "Resilience",
-            "serviceLevel": "1min/24h",
-            "duration": "86400",
-            "target_value": "60000",
-            "serviceLevelDetail": [
-              {
-                "unit": "ms",
-                "value": "6000",
-                "operator": "greater"
-              },
-              {
-                "unit": "86400",
-                "value": "sec",
-                "operator": "equal"
-              }
-            ]
-          }
+          "guarantee_name": "Availability",
+          "guarantee_threshold": "98",
+          "guarantee_operator": "greater",
+          "guarantee_unit": "%",
+          "guarantee_period": "Daily",
+          "guarantee_definition": "",
+          "guarantee_service_level": "1728sec/24h",
+          "target_slo": [
+            {
+              "target_kpi": "Downtime",
+              "target_value": "1728s",
+              "target_operator": "less",
+              "target_duration": "10s",
+              "target_period": "24h",
+              "target_service_level":"Downtime less 1728s"
+            }
+          ]
         }
       ]
+    },
+    "licences": {
+        "service_based": {
+			"service_licence_type": "Trial",
+			"service_licence_instances": "20",
+			"service_licence_period": "30",
+			"service_licence_expiration_date": "2018-12-14T11:35:10Z"
+		}
     }
   }
 }
-
 ```
 		
 		
