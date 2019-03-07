@@ -43,6 +43,8 @@
 | Access a list with NS that do not have associated agreements yet| `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/services/agreements/false`|  
 | Check each micro-service’s availability/health | `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/ping`| 
 | Delete cust-ns-sla correlation based on sla uuid| `DELETE` | `curl -X DELETE http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/agreements/{sla_uuid}` |  
+| Access a list with NS deployment flavours | `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/deploymentflavours/{nsd_uuid}`|  
+| Access deployment flavours information for specific NS and SLA | `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/mgmt/deploymentflavours/{nsd_uuid}/{sla_uuid}`|  
 
 Expected returned data for all the mentioned endpoint is:
 
