@@ -5,7 +5,7 @@ Install Apache Apache Maven Project
   sudo apt-get install maven
 ```
 
-Install Apache Apache Tomcat
+Install Apache Tomcat,
 You can use this tutorial here:
 ```sh
   https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-8-on-ubuntu-16-04
@@ -16,8 +16,21 @@ Follow the the installation guide of the following repository:
 ```sh
   https://github.com/sonata-nfv/tng-cat
 ```
-
-Or, if you have docker and docker-compose installed, you can run:
+Install RabbitMQ, You can follow the the installation guide below:
 ```sh
-  docker-compose up
+  https://www.rabbitmq.com/download.html
+```
+For the RabbitMq:
+1. Create an exchange named: son-kernel
+
+Install PostgreSQL DB, You can follow the the installation guide below:
+```sh
+  https://www.postgresql.org/download/
+```
+Finally:
+```sh
+  cd tng-sla-mgmt
+  mvn package
+  Copy the generated .war file to the Tomcat's ROOT directory
+  Enjoy!
 ```
