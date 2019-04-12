@@ -12,10 +12,11 @@ The documentation produced can be found in the following pages:
 * [SLA Manager Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Architecture)
 * [Installation](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Installation)
 * [SLA Descriptors](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Descriptors)
-* [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
 * [SLA Correlations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Correlations)
 * [SLA Violations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Violations)
+* [License based SLAs](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/License-based-SLAs)
 * [SLA Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Workflow)
+* [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
 * [Logging](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Logging)
 
 
