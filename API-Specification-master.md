@@ -24,6 +24,7 @@
 | -------------------------- | ----------- | --------------------------------------- |  
 | Get all violations | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/violations/` | 
 | Get a specific violation | `GET`    | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/violations/{nsi_uuid}/{sla_uuid}`| 
+| Get Percentage of SLA Agreements vs. Violations (in the last d days - optional) | `GET` | `curl -H "Content-type:application/json" http://localhost:8080/tng-sla-mgmt/api/slas/v1/violations/violationspercentage?d-<>`| 
 
 ### Licensing
 |           Action           | HTTP Method |                  Endpoint            |  
