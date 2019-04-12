@@ -30,7 +30,11 @@ Install PostgreSQL DB, You can follow the the installation guide below:
 Finally:
 ```sh
   cd tng-sla-mgmt
+  Check the ENV variables in the DOCKERFILE and update the connectors in the project accordingly (Files: All java files in 
+  messaging directory, db_operations.java)
+  Save the project
   mvn package
   Copy the generated .war file to the Tomcat's ROOT directory
+  Visit http://127.0.0.1:8080/tng-sla-mgmt
   Enjoy!
 ```
