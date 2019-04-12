@@ -1,3 +1,5 @@
+There is a Swagger version of this page with a more readable and structured format, as well as a server to perform some tests at. Visit the Swagger Documentation from here.
+
 ### SLA Templates
 
 |           Action          | HTTP Method |                  Endpoint               |  
