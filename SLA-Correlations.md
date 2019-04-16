@@ -41,7 +41,7 @@ The ns-custumer-sla correlations are stored into the SLA Manager's internal Post
 
 ## Correlations between SLA, Customer and License
 
-`Input here`
+During the Network Service Instantiation, if the the process is succesfull, the SLA Manager creates and stores correlations between the instantiated NS, tha Customer, the selected SLA and the corresponding Licensing Information. The SLA Manager stores the correlations between the end-user (i.e. customer), the corresponding licenses, and the number of successful instantiations, resulting from the successful placement of the service through the MANO Framework.The ns-custumer-sla-license correlations are stored into the SLA Manager's internal PostgreSQL Database, into the table sla_licensing
 
 ```json
 {
