@@ -1,8 +1,6 @@
 In order for a network service to be deployed in the service provider’s infrastructure, several steps should be done with regards to the performance estimation and the required quality, that should be agreed in the final SLA Agreement with a License attached.   
 
-![SLA FLOW](SLAM-Y2-Flow.jpg)
-
-
+![SLAM Flow](images/SLAM-Y2-Flow.jpg)
 ### Definition of SLA Templates
 
 *  STEP 1: Check if there is a NS in the 5GTANGO Catalogue. The oparator may define many SLA Templates per Network Service. Each Template should have a different 
