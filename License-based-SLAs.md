@@ -22,10 +22,7 @@ The License SLO includes the following:
 ```
 
 ### Workflow
-In this section we are going to describe the end-to end workflow for establishing licenses through SLAs and enforce them after the NS instantiation, as depicted in the figure below.
-
-
-On the Customer side, we have the Portal along with Gatekeeper that implements the communication of the outer world with the inner components. The Gatekeeper awaits a request for an SLA creation in order to trigger the process. In detail, the steps include the following: 
+In this section we are going to describe the end-to end workflow for establishing licenses through SLAs and enforce them after the NS instantiation. On the Customer side, we have the Portal along with Gatekeeper that implements the communication of the outer world with the inner components. The Gatekeeper awaits a request for an SLA creation in order to trigger the process. In detail, the steps include the following: 
 *  *Step 1:*  The workflow is triggered by the SP owner who enters the Portal and starts the creation of an SLA. The SP owner gives the mandatory parameters for the SLA creation (e.g. QoS parameters, expiration date etc.), selects the corresponding NS and the desired license type (i.e. public, trial, private). In case the SP owner select a trial or private license, it is mandatory to select the allowed instances as well as the valid period of the license.
 *  *Step 2:* The Gatekeeper promotes the request to the SLA Manager, with the necessary authentication details.
 *  *Step 3:* The Licensing Mechanism (into the SLAM) receives the necessary parameters (i.e. license type, allowed instances, license expiration date) among with the customer’s authentication details, and stores a license record into the SLAM Correlation Database. Additionally, it sends the license information as an additional SLO to the SLAM in order to include it into the SLA Template.
