@@ -1,5 +1,8 @@
 In order for a network service to be deployed in the service provider’s infrastructure, several steps should be done with regards to the performance estimation and the required quality, that should be agreed in the final SLA Agreement with a License attached.   
 
+![SLA FLOW](images/SLA-Y2-Flow.jpg)
+
+
 ### Definition of SLA Templates
 
 *  STEP 1: Check if there is a NS in the 5GTANGO Catalogue. The oparator may define many SLA Templates per Network Service. Each Template should have a different 
@@ -27,5 +30,4 @@ name or/and diffrent version.
 *  STEP 10: Once a NS is terminated, all the associated SLA (the agreements, not the templates) are removed from the SLA Manager's database. In addition, the Monitoring Manager gets informed, in order to
 stop monitoring the metrics for the SLA that is associated to the terminated NS.
 
-![SLA FLOW](images/SLA_FLOW-Y1.jpg)
  
