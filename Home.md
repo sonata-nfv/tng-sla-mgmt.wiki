@@ -9,14 +9,14 @@ Here you find additional information for the 5GTANGO SLA Manager component.
 
 The documentation produced can be found in the following pages:
 * [Introduction](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Introduction)
-* [SLA Manager Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Architecture)
 * [Installation](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Installation)
+* [SLA Manager Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Architecture)
+* [SLA Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Workflow)
+* [License based SLAs](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/License-based-SLAs)
 * [SLA Descriptors](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Descriptors)
+* [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
 * [SLA Correlations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Correlations)
 * [SLA Violations](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Violations)
-* [License based SLAs](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/License-based-SLAs)
-* [SLA Workflow](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/SLA-Workflow)
-* [API Specification](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/API-Specification)
 * [Logging](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/Logging)
 
 
