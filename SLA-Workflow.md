@@ -1,6 +1,6 @@
 In order for a network service to be deployed in the service provider’s infrastructure, several steps should be done with regards to the required quality that should be agreed in the final SLA Agreement with a License attached.   
 
-<p align="center"><img src="https://github.com/sonata-nfv/tng-api-gtw/wiki/images/SLAM-Y2-Flow.jpg"/></p>
+<p align="center"><img src="https://github.com/sonata-nfv/tng-sla-mgmt/wiki/images/SLAM-Y2-Flow.jpg"/></p>
 
 ### Definition of an SLA Template with License Information
 
