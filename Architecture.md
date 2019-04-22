@@ -1,6 +1,6 @@
 The SLA Manager's internal architecture is shown below.
 
-![SLA Manager Internal Architecture](images/Y2-Architecture.png)
+![SLA Manager Internal Architecture](https://github.com/sonata-nfv/tng-sla-mgmt/wiki/images/Y2-Architecture.jpg)
 
  The **SLA Template Management** component is responsible for receiving all the appropriate information from different stakeholders and formulate a Service Level Agreement in an efficient way. In addition, it is responsible for the mapping of high-level requirements to low-level resource attributes, through a Mapping Mechanism.      
    *  *SLA Template Generator:* ﬁrstly, creates SLA templates for the Provider, and secondly creates the ﬁnal SLA itself. 
